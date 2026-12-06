@@ -1,4 +1,4 @@
-# Hi there, I'm Miguel 👋
+# Hi there, I'm Miguel Cerrato 👋
 
 **Software Engineer | Cross-platform C#/.NET & Avalonia UI Developer**
 
