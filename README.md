@@ -39,4 +39,4 @@ A collection of open-source system administration utilities built with C# and Av
 
 ### 📫 Connect
 * **GitHub:** [@mijocecr](https://github.com/mijocecr)
-* **AUR Maintainer:** `mijocecr`
+* **AUR Maintainer:** `cerratonix`
