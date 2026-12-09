@@ -41,12 +41,12 @@ yay -S raid-util-bin samba-util-bin iscsi-util-bin rdesk-util-bin
 ```
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/3834b865-ced6-4ed6-9feb-86e8ddcae1b2" width="420" alt="RDESK-Util">
+  <img src="assets/rdesk-util.png" width="420" alt="RDESK-Util">
   <img src="assets/raid-util.gif" width="420" alt="RAID-Util">
 </p>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/1063975b-6f3b-4d2a-81a3-a7ae1c4e7e8f" width="420" alt="SAMBA-Util">
-  <img src="https://github.com/user-attachments/assets/dcf7d566-321e-429f-bfa3-91dcaf2e9297" width="420" alt="iSCSI-Util">
+  <img src="assets/samba-util.gif" width="420" alt="SAMBA-Util">
+  <img src="assets/iscsi-util.gif" width="420" alt="iSCSI-Util">
 </p>
 
 ---
