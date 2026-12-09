@@ -2,7 +2,7 @@
 
 **Software Engineer · C#/.NET & Avalonia UI · Linux system utilities**
 
-[![AUR packages](https://img.shields.io/badge/AUR-4%20packages-1793d1?logo=archlinux&logoColor=white)](https://aur.archlinux.org/packages?K=cerratonix)
+[![AUR packages](https://img.shields.io/badge/AUR-4%20packages-1793d1?logo=archlinux&logoColor=white)](https://aur.archlinux.org/packages?O=0&SeB=m&K=cerratonix&outdated=&SB=m&SO=d&PP=50&submit=Go)
 [![Latest release](https://img.shields.io/github/v/release/mijocecr/raid-util?label=latest%20release)](https://github.com/mijocecr/raid-util/releases/latest)
 [![GitHub](https://img.shields.io/badge/GitHub-mijocecr-181717?logo=github&logoColor=white)](https://github.com/mijocecr)
 
