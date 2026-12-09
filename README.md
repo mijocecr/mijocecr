@@ -51,20 +51,20 @@ yay -S raid-util-bin samba-util-bin iscsi-util-bin rdesk-util-bin
 
 ---
 
+### 💡 Engineering Principles
+
+1. **Human-Centric Design:** Complex Linux subsystems shouldn't require memorizing flags for everyday administration.
+2. **Do One Thing Well:** Focused, lightweight tools without bloat or unnecessary scope creep.
+3. **Self-Hosted & Open:** Favoring open standards, peer-to-peer connectivity, and full user control over software and hardware.
+
+---
+
 ### 💼 Business & Multiplatform Software
 
 * **Monitux POS** — Full-featured Point of Sale ecosystem (`Monitux_POS_M` +
   `Monitux_POS_API`) engineered in C# and Avalonia UI, running across Desktop,
   Android and WebAssembly. The source is private/commercial; a live demo is
   available at **[monitux-pos.cerratonix.workers.dev](https://monitux-pos.cerratonix.workers.dev/)**.
-
----
-
-### 💡 Engineering Principles
-
-1. **Human-Centric Design:** Complex Linux subsystems shouldn't require memorizing flags for everyday administration.
-2. **Do One Thing Well:** Focused, lightweight tools without bloat or unnecessary scope creep.
-3. **Self-Hosted & Open:** Favoring open standards, peer-to-peer connectivity, and full user control over software and hardware.
 
 ---
 
