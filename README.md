@@ -40,13 +40,13 @@ Quick start on Arch Linux / Manjaro / EndeavourOS:
 yay -S raid-util-bin samba-util-bin iscsi-util-bin rdesk-util-bin
 ```
 <p align="center">
-  <img src="assets/rdesk-util.png" width="1024" alt="RDESK-Util">
+  <img src="assets/rdesk-util.png" width="760" alt="RDESK-Util">
 </p>
 
 <p align="center">
-  <img src="assets/samba-util.gif" width="300" alt="SAMBA-Util">
-  <img src="assets/raid-util.gif" width="300" alt="RAID-Util">
-  <img src="assets/iscsi-util.gif" width="300" alt="iSCSI-Util">
+  <img src="assets/samba-util.gif" width="240" alt="SAMBA-Util">
+  <img src="assets/raid-util.gif" width="240" alt="RAID-Util">
+  <img src="assets/iscsi-util.gif" width="240" alt="iSCSI-Util">
 </p>
 
 ---
