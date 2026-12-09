@@ -44,9 +44,9 @@ yay -S raid-util-bin samba-util-bin iscsi-util-bin rdesk-util-bin
 </p>
 
 <p align="center">
-  <img src="assets/samba-util.gif" width="320" alt="SAMBA-Util">
-  <img src="assets/raid-util.gif" width="320" alt="RAID-Util">
-  <img src="assets/iscsi-util.gif" width="320" alt="iSCSI-Util">
+  <img src="assets/samba-util.gif" width="300" alt="SAMBA-Util">
+  <img src="assets/raid-util.gif" width="300" alt="RAID-Util">
+  <img src="assets/iscsi-util.gif" width="300" alt="iSCSI-Util">
 </p>
 
 ---
