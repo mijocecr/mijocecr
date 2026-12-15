@@ -43,7 +43,7 @@ yay -S clean-util-bin
 <p align="center"> <img src="assets/samba-util.gif" width="240" alt="samba-util"> <img src="assets/raid-util.gif" width="240" alt="raid-util"> <img src="assets/iscsi-util.gif" width="240" alt="iscsi-util"> </p>
 
 
-<p align="center"> <img src="https://github.com/user-attachments/assets/14a4b77a-18ac-47e9-ac2a-cf4474f6221e" width="760" alt="clean-util"> </p>
+<p align="center"> <img src="assets/clean-util.png" width="760" alt="clean-util"> </p>
 
 ---
 
