@@ -64,5 +64,5 @@ yay -S clean-util-bin
 ### 📫 Connect
 
 * **GitHub:** [@mijocecr](https://github.com/mijocecr)
-* **AUR Maintainer:** [cerratonix](https://aur.archlinux.org/packages?K=cerratonix)
+* **AUR Maintainer:** [cerratonix](https://aur.archlinux.org/packages?O=0&SeB=m&K=cerratonix&outdated=&SB=m&SO=d&PP=50&submit=Go)
 * **Live demo:** [Monitux POS](https://monitux-pos.cerratonix.workers.dev/)
