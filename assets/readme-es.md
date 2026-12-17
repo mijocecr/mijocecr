@@ -30,6 +30,7 @@ Utilidades de administración de sistemas de código abierto construidas con C# 
 
 Inicio rápido en Arch Linux / Manjaro / EndeavourOS:
 
+
 ```bash
 yay -S raid-util-bin
 yay -S samba-util-bin
@@ -41,6 +42,7 @@ yay -S clean-util-bin
 <p align="center"> <img src="assets/rdesk-util.png" width="760" alt="rdesk-util"> </p>
 
 <p align="center"> <img src="assets/samba-util.gif" width="240" alt="samba-util"> <img src="assets/raid-util.gif" width="240" alt="raid-util"> <img src="assets/iscsi-util.gif" width="240" alt="iscsi-util"> </p>
+
 
 <p align="center"> <img src="assets/clean-util.png" width="760" alt="clean-util"> </p>
 
