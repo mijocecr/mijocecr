@@ -1,6 +1,6 @@
 ---
 
-🌐  [English](assets/readme-es.md) | Español
+🌐  [English](../README.md) | Español
 
 ---
 
@@ -48,12 +48,11 @@ yay -S clean-util-bin
 
 
 
-<p align="center"> <img src="assets/rdesk-util.png" width="760" alt="rdesk-util"> </p>
+<p align="center"> <img src="rdesk-util.png" width="760" alt="rdesk-util"> </p>
 
-<p align="center"> <img src="assets/samba-util.gif" width="240" alt="samba-util"> <img src="assets/raid-util.gif" width="240" alt="raid-util"> <img src="assets/iscsi-util.gif" width="240" alt="iscsi-util"> </p>
+<p align="center"> <img src="samba-util.gif" width="240" alt="samba-util"> <img src="raid-util.gif" width="240" alt="raid-util"> <img src="iscsi-util.gif" width="240" alt="iscsi-util"> </p>
 
-
-<p align="center"> <img src="assets/clean-util.png" width="760" alt="clean-util"> </p>
+<p align="center"> <img src="clean-util.png" width="760" alt="clean-util"> </p>
 
 ---
 
