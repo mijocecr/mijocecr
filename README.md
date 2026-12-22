@@ -9,7 +9,13 @@
 
 **Software Engineer · C#/.NET & Avalonia UI · Linux system utilities**
 
-[![AUR packages](https://img.shields.io/badge/AUR-5%20packages-1793d1?logo=archlinux&logoColor=white)](https://aur.archlinux.org/packages?O=0&SeB=m&K=cerratonix&outdated=&SB=m&SO=d&PP=50&submit=Go) <!-- LATEST_RELEASE_START --> [![Latest release](https://img.shields.io/badge/latest-samba--util%20v4.6.6-2ea44f)](https://github.com/mijocecr/samba-util/releases/tag/samba-util_v4.6.6) <!-- LATEST_RELEASE_END --> [![GitHub](https://img.shields.io/badge/GitHub-mijocecr-181717?logo=github&logoColor=white)](https://github.com/mijocecr)
+[![AUR packages](https://img.shields.io/badge/AUR-5%20packages-1793d1?logo=archlinux&logoColor=white)](https://aur.archlinux.org/packages?O=0&SeB=m&K=cerratonix&outdated=&SB=m&SO=d&PP=50&submit=Go) <!-- LATEST_RELEASE_START -->
+[![Latest samba-util](https://img.shields.io/github/v/release/mijocecr/samba-util?display_name=tag&label=latest%20samba-util&color=2ea44f)](https://github.com/mijocecr/samba-util/releases/latest)
+[![Latest raid-util](https://img.shields.io/github/v/release/mijocecr/raid-util?display_name=tag&label=latest%20raid-util&color=2ea44f)](https://github.com/mijocecr/raid-util/releases/latest)
+[![Latest iscsi-util](https://img.shields.io/github/v/release/mijocecr/iscsi-util?display_name=tag&label=latest%20iscsi-util&color=2ea44f)](https://github.com/mijocecr/iscsi-util/releases/latest)
+[![Latest rdesk-util](https://img.shields.io/github/v/release/mijocecr/rdesk-util?display_name=tag&label=latest%20rdesk-util&color=2ea44f)](https://github.com/mijocecr/rdesk-util/releases/latest)
+[![Latest clean-util](https://img.shields.io/github/v/release/mijocecr/clean-util?display_name=tag&label=latest%20clean-util&color=2ea44f)](https://github.com/mijocecr/clean-util/releases/latest)
+<!-- LATEST_RELEASE_END --> [![GitHub](https://img.shields.io/badge/GitHub-mijocecr-181717?logo=github&logoColor=white)](https://github.com/mijocecr)
 
 I build cross-platform desktop, mobile, and web applications, along with clean, human-centric Linux system utilities. My engineering philosophy focuses on simplicity, hardware longevity, and turning complex command-line subsystems into intuitive, reliable, self-contained tools.
 
